@@ -84,6 +84,7 @@ public class ExoticGarden extends JavaPlugin implements SlimefunAddon {
 
     @Override
     public void onEnable() {
+        getLogger().info("✦ 🌿 Loading ExoticGarden... ✦ | Original ExoticGarden by TheBusyBiscuit | Maintained by wickidcow");
         PaperLib.suggestPaper(this);
 
         if (!schematicsFolder.exists()) {
