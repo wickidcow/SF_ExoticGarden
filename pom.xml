@@ -6,7 +6,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>io.github.wickidcow</groupId>
     <artifactId>ExoticGarden</artifactId>
-    <version>1.0.3</version>
+    <version>1.0.4</version>
     <name>ExoticGarden</name>
     <description>Universal ExoticGarden maintenance fork for Minecraft 1.21.11 through 26.3 and compatible Slimefun4 runtimes.</description>
     <url>https://github.com/wickidcow/SF_ExoticGarden</url>
