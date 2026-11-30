@@ -1,4 +1,4 @@
-name: Build ExoticGarden 1.0.3
+name: Build ExoticGarden 1.0.4
 
 on:
   push:
@@ -12,8 +12,8 @@ permissions:
   contents: write
 
 env:
-  VERSION: "1.0.3"
-  OUTPUT_NAME: "SF_ExoticGarden1.0.3.jar"
+  VERSION: "1.0.4"
+  OUTPUT_NAME: "SF_ExoticGarden1.0.4.jar"
 
 concurrency:
   group: exoticgarden-${{ github.workflow }}-${{ github.ref }}
@@ -51,8 +51,8 @@ jobs:
         run: mvn -B -ntp clean test "-Dpaper.version=[26.2.build,26.3)"
       - name: Restore inherited source before 26.3 compatibility build
         run: git checkout -- src/main/java
-      - name: Verify Paper 26.3 alpha compile compatibility
-        run: mvn -B -ntp clean test -Dpaper.version=26.3-rc-3.build.1-alpha
+      - name: Verify Paper 26.3 stable compile compatibility
+        run: mvn -B -ntp clean test "-Dpaper.version=[26.3.build,26.4.build)"
       - name: Restore inherited source before release build
         run: git checkout -- src/main/java
       - name: Build universal release JAR from 1.21.11 baseline
